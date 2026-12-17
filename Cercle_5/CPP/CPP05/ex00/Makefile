@@ -5,8 +5,10 @@ HEADERS = Bureaucrat.hpp
 OBJS = $(SRCS:.cpp=.o)
 
 CC = c++
-FLAGS = -Werror -Wextra -Wall --std=c++98
+FLAGS = -Werror -Wextra -Wall -std=c++98
 RM = rm -rf
+
+all: $(NAME)
 
 $(NAME): $(OBJS)
 	@$(CC) $(FLAGS) $(OBJS) -o $(NAME)

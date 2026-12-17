@@ -13,6 +13,7 @@ class PresidentialPardonForm : public AForm {
 
 	public :
 
+		PresidentialPardonForm( void );
 		PresidentialPardonForm( const std::string target );
 		~PresidentialPardonForm();
 		PresidentialPardonForm( const PresidentialPardonForm &src );

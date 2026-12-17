@@ -18,6 +18,7 @@ class Form {
 
 	public :
 
+		Form( void );
 		Form( const std::string name, int sign, int exec );
 		~Form();
 		Form( const Form &src );

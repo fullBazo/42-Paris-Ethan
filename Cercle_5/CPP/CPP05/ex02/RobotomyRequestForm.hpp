@@ -13,6 +13,7 @@ class RobotomyRequestForm : public AForm {
 
 	public :
 
+		RobotomyRequestForm( void );
 		RobotomyRequestForm( const std::string target );
 		~RobotomyRequestForm();
 		RobotomyRequestForm( const RobotomyRequestForm &src );

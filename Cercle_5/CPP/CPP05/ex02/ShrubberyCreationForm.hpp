@@ -13,6 +13,7 @@ class ShrubberyCreationForm : public AForm {
 
 	public :
 
+		ShrubberyCreationForm( void );
 		ShrubberyCreationForm( const std::string target );
 		~ShrubberyCreationForm();
 		ShrubberyCreationForm( const ShrubberyCreationForm &src );

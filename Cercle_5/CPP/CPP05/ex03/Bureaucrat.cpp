@@ -11,6 +11,10 @@ const char *Bureaucrat::GradeTooLowException::what() const throw()
 	return "grade is too low (it must be between 1 and 150)";
 }
 
+Bureaucrat::Bureaucrat( void ) : _name( "Default" ), _grade( 150 )
+{
+}
+
 Bureaucrat::Bureaucrat( const std::string name, int grade ) : _name( name ), _grade( grade )
 {
 	if ( _grade < 1 )

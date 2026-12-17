@@ -23,6 +23,7 @@ class AForm {
 
 	public :
 
+		AForm( void );
 		AForm( const std::string name, int sign, int exec );
 		virtual ~AForm();
 		AForm( const AForm &src );

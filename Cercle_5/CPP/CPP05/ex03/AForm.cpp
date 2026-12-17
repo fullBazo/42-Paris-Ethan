@@ -16,6 +16,11 @@ const char *AForm::FormNotSignedException::what() const throw()
 	return "the form is not signed";
 }
 
+AForm::AForm( void )
+	: _name( "Default" ), _isSigned( false ), _sign( 150 ), _exec( 150 )
+{
+}
+
 AForm::AForm( const std::string name, int sign, int exec )
 	: _name( name ), _isSigned( false ), _sign( sign ), _exec( exec )
 {

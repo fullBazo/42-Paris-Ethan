@@ -11,6 +11,11 @@ const char *Form::GradeTooLowException::what() const throw()
 	return "grade is too low";
 }
 
+Form::Form( void )
+	: _name( "Default" ), _isSigned( false ), _sign( 150 ), _exec( 150 )
+{
+}
+
 Form::Form( const std::string name, int sign, int exec )
 	: _name( name ), _isSigned( false ), _sign( sign ), _exec( exec )
 {
